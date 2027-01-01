@@ -1,0 +1,47 @@
+name: Source checks
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: checks-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  windows:
+    name: Windows / Python 3.12
+    runs-on: windows-2025
+    timeout-minutes: 10
+    env:
+      PYTHONUTF8: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+      PIP_DISABLE_PIP_VERSION_CHECK: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Check tracked files for private data
+        run: python .github/check_source.py
+      - name: Test the source guard
+        run: python -m unittest discover -s .github -p test_check_source.py -v
+      - name: Install check tools only
+        run: >-
+          python -m pip install --only-binary=:all: --no-deps -r .github/requirements-ci.txt
+      - name: Check Python syntax and common errors
+        run: python -m ruff check --isolated --target-version py312 --select E9,F63,F7,F82,F601,F602 app tools .github
+      - name: Run offline regression tests
+        working-directory: app
+        run: >-
+          python -B -X utf8 -m tests.run_suite -j 2
+          test_import_model test_translator_glossary test_portable_chapter_list
+          test_text_effect_domain test_text_engine_cache test_keep_original_files

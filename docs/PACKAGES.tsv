@@ -1,0 +1,128 @@
+Package	Version	Scope	License (metadata)	Project	Notices relative to Lib/site-packages
+annotated-doc	0.0.7	installed	MIT	https://pypi.org/project/annotated-doc/	annotated_doc-0.0.7.dist-info/licenses/LICENSE
+annotated-types	0.8.0	installed	MIT	https://pypi.org/project/annotated-types/	annotated_types-0.8.0.dist-info/licenses/LICENSE
+anyio	4.16.0	installed	MIT	https://pypi.org/project/anyio/	anyio-4.16.0.dist-info/licenses/LICENSE
+autocommand	2.2.2	vendored	LGPLv3	https://pypi.org/project/autocommand/	setuptools/_vendor/autocommand-2.2.2.dist-info/LICENSE
+backports.tarfile	1.2.0	vendored	MIT License	https://pypi.org/project/backports.tarfile/	setuptools/_vendor/backports.tarfile-1.2.0.dist-info/LICENSE
+backports.zstd	1.8.1	installed	PSF-2.0	https://pypi.org/project/backports.zstd/	backports_zstd-1.8.1.dist-info/licenses/LICENSE.txt | backports_zstd-1.8.1.dist-info/licenses/LICENSE_zstd.txt
+brotli	1.2.1	installed	MIT	https://pypi.org/project/brotli/	brotli-1.2.1.dist-info/licenses/LICENSE
+brotlicffi	1.2.1.0	installed	MIT	https://pypi.org/project/brotlicffi/	brotlicffi-1.2.1.0.dist-info/licenses/LICENSE
+catalogue	2.0.10	installed	MIT	https://pypi.org/project/catalogue/	catalogue-2.0.10.dist-info/LICENSE
+certifi	2026.11.20	installed	MPL-2.0	https://pypi.org/project/certifi/	certifi-2026.11.20.dist-info/licenses/LICENSE
+cffi	2.1.1	installed	MIT-0	https://pypi.org/project/cffi/	cffi-2.1.1.dist-info/licenses/LICENSE
+charset-normalizer	3.5.3	installed	MIT	https://pypi.org/project/charset-normalizer/	charset_normalizer-3.5.3.dist-info/licenses/LICENSE
+click	8.5.1	installed	BSD-3-Clause	https://pypi.org/project/click/	click-8.5.1.dist-info/licenses/LICENSE.txt
+colorama	0.4.6	installed	BSD License	https://pypi.org/project/colorama/	colorama-0.4.6.dist-info/licenses/LICENSE.txt
+contourpy	1.4.0	installed	BSD-3-Clause	https://pypi.org/project/contourpy/	contourpy-1.4.0.dist-info/licenses/LICENSE
+cryptography	51.0.0	installed	Apache-2.0 OR BSD-3-Clause	https://pypi.org/project/cryptography/	cryptography-51.0.0.dist-info/licenses/LICENSE | cryptography-51.0.0.dist-info/licenses/LICENSE.APACHE | cryptography-51.0.0.dist-info/licenses/LICENSE.BSD
+cycler	0.12.1	installed	BSD License	https://pypi.org/project/cycler/	cycler-0.12.1.dist-info/LICENSE
+defusedxml	0.7.1	installed	PSFL	https://pypi.org/project/defusedxml/	defusedxml-0.7.1.dist-info/LICENSE
+docx2txt	0.9	installed	See package notices / verify	https://pypi.org/project/docx2txt/	docx2txt-0.9.dist-info/licenses/LICENSE.txt
+einops	0.8.2	installed	MIT	https://pypi.org/project/einops/	einops-0.8.2.dist-info/licenses/LICENSE
+filelock	4.3.2	installed	MIT	https://pypi.org/project/filelock/	filelock-4.3.2.dist-info/licenses/LICENSE
+fonttools	4.69.1	installed	MIT	https://pypi.org/project/fonttools/	fonttools-4.69.1.dist-info/licenses/LICENSE | fonttools-4.69.1.dist-info/licenses/LICENSE.external
+fsspec	2026.9.0	installed	BSD-3-Clause	https://pypi.org/project/fsspec/	fsspec-2026.9.0.dist-info/licenses/LICENSE
+fugashi	1.5.2	installed	MIT AND BSD-3-Clause	https://pypi.org/project/fugashi/	fugashi-1.5.2.dist-info/licenses/LICENSE | fugashi-1.5.2.dist-info/licenses/LICENSE.mecab
+h11	0.16.0	installed	MIT	https://pypi.org/project/h11/	h11-0.16.0.dist-info/licenses/LICENSE.txt
+hf-xet	1.8.0	installed	Apache-2.0	https://pypi.org/project/hf-xet/	hf_xet-1.8.0.dist-info/licenses/LICENSE
+httpcore	1.0.9	installed	BSD-3-Clause	https://pypi.org/project/httpcore/	httpcore-1.0.9.dist-info/licenses/LICENSE.md
+httpcore2	2.17.0	installed	BSD-3-Clause	https://pypi.org/project/httpcore2/	httpcore2-2.17.0.dist-info/licenses/LICENSE.md
+httpx	0.29.0	installed	BSD-3-Clause	https://pypi.org/project/httpx/	httpx-0.29.0.dist-info/licenses/LICENSE.md
+httpx2	2.17.0	installed	BSD-3-Clause	https://pypi.org/project/httpx2/	httpx2-2.17.0.dist-info/licenses/LICENSE.md
+huggingface_hub	2.5.0	installed	Apache-2.0	https://pypi.org/project/huggingface_hub/	huggingface_hub-2.5.0.dist-info/licenses/LICENSE
+idna	3.20	installed	BSD-3-Clause	https://pypi.org/project/idna/	idna-3.20.dist-info/licenses/LICENSE.md
+importlib_metadata	8.7.1	vendored	Apache-2.0	https://pypi.org/project/importlib_metadata/	setuptools/_vendor/importlib_metadata-8.7.1.dist-info/licenses/LICENSE
+inflate64	1.0.4	installed	LGPL-2.1-or-later	https://pypi.org/project/inflate64/	inflate64-1.0.4.dist-info/licenses/COPYING
+jaconv	0.5.0	installed	MIT License	https://pypi.org/project/jaconv/	jaconv-0.5.0.dist-info/licenses/LICENSE
+jaraco.classes	3.4.0	installed	MIT License	https://pypi.org/project/jaraco.classes/	jaraco.classes-3.4.0.dist-info/LICENSE
+jaraco.context	6.1.0	vendored	MIT	https://pypi.org/project/jaraco.context/	setuptools/_vendor/jaraco_context-6.1.0.dist-info/licenses/LICENSE
+jaraco.context	6.1.2	installed	MIT	https://pypi.org/project/jaraco.context/	jaraco_context-6.1.2.dist-info/licenses/LICENSE
+jaraco.functools	4.4.0	vendored	MIT	https://pypi.org/project/jaraco.functools/	setuptools/_vendor/jaraco_functools-4.4.0.dist-info/licenses/LICENSE
+jaraco.functools	4.6.0	installed	MIT	https://pypi.org/project/jaraco.functools/	jaraco_functools-4.6.0.dist-info/licenses/LICENSE
+jaraco.text	4.0.0	vendored	MIT License	https://pypi.org/project/jaraco.text/	setuptools/_vendor/jaraco.text-4.0.0.dist-info/LICENSE
+Jinja2	3.1.6	installed	BSD License	https://pypi.org/project/Jinja2/	jinja2-3.1.6.dist-info/licenses/LICENSE.txt
+jiter	0.19.0	installed	MIT	https://pypi.org/project/jiter/	jiter-0.19.0.dist-info/licenses/LICENSE
+kernels	0.19.1	installed	Apache-2.0	https://pypi.org/project/kernels/	[portable root] licenses/runtime/Apache-2.0.txt
+keyring	25.7.0	installed	MIT	https://pypi.org/project/keyring/	keyring-25.7.0.dist-info/licenses/LICENSE
+kiwisolver	1.5.1	installed	BSD License	https://pypi.org/project/kiwisolver/	kiwisolver-1.5.1.dist-info/licenses/LICENSE
+llvmlite	0.50.0	installed	BSD-2-Clause AND Apache-2.0 WITH LLVM-exception	https://pypi.org/project/llvmlite/	llvmlite-0.50.0.dist-info/licenses/LICENSE | llvmlite-0.50.0.dist-info/licenses/LICENSE.thirdparty
+lxml	6.2.1	installed	BSD-3-Clause	https://pypi.org/project/lxml/	lxml-6.2.1.dist-info/licenses/LICENSE.txt | lxml-6.2.1.dist-info/licenses/LICENSES.txt
+markdown-it-py	4.3.0	installed	MIT License	https://pypi.org/project/markdown-it-py/	markdown_it_py-4.3.0.dist-info/licenses/LICENSE | markdown_it_py-4.3.0.dist-info/licenses/LICENSE.markdown-it
+MarkupSafe	3.0.4	installed	BSD-3-Clause	https://pypi.org/project/MarkupSafe/	markupsafe-3.0.4.dist-info/licenses/LICENSE.txt
+matplotlib	3.11.2	installed	Python Software Foundation License	https://pypi.org/project/matplotlib/	matplotlib-3.11.2.dist-info/LICENSE
+mdurl	0.1.2	installed	MIT License	https://pypi.org/project/mdurl/	mdurl-0.1.2.dist-info/LICENSE
+more-itertools	10.8.0	vendored	MIT	https://pypi.org/project/more-itertools/	setuptools/_vendor/more_itertools-10.8.0.dist-info/licenses/LICENSE
+more-itertools	11.2.1	installed	MIT	https://pypi.org/project/more-itertools/	more_itertools-11.2.1.dist-info/licenses/LICENSE
+mpmath	1.3.0	installed	BSD	https://pypi.org/project/mpmath/	mpmath-1.3.0.dist-info/LICENSE
+multivolumefile	0.2.3	installed	LGPL-2.1+	https://pypi.org/project/multivolumefile/	multivolumefile-0.2.3.dist-info/LICENSE
+natsort	8.4.0	installed	MIT	https://pypi.org/project/natsort/	natsort-8.4.0.dist-info/LICENSE
+networkx	3.7	installed	BSD-3-Clause	https://pypi.org/project/networkx/	networkx-3.7.dist-info/licenses/LICENSE.txt
+numba	0.68.1	installed	BSD	https://pypi.org/project/numba/	numba-0.68.1.dist-info/licenses/LICENSE | numba-0.68.1.dist-info/licenses/LICENSES.third-party
+numpy	2.5.5	installed	BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0	https://pypi.org/project/numpy/	numpy-2.5.5.dist-info/licenses/
+openai	3.62.2	installed	Apache-2.0	https://pypi.org/project/openai/	openai-3.62.2.dist-info/licenses/LICENSE
+opencc-python-reimplemented	0.1.7	installed	Apache License	https://pypi.org/project/opencc-python-reimplemented/	opencc_python_reimplemented-0.1.7.dist-info/LICENSE.txt
+opencv-python	5.1.0.95	installed	Apache 2.0	https://pypi.org/project/opencv-python/	opencv_python-5.1.0.95.dist-info/LICENSE-3RD-PARTY.txt | opencv_python-5.1.0.95.dist-info/LICENSE.txt
+ordered-set	4.1.0	installed	MIT License	https://pypi.org/project/ordered-set/	[portable root] licenses/runtime/ordered-set-MIT.txt
+packaging	26.3	vendored	Apache-2.0 OR BSD-2-Clause	https://pypi.org/project/packaging/	setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE | setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE.APACHE | setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE.BSD
+packaging	26.4	installed	Apache-2.0 OR BSD-2-Clause	https://pypi.org/project/packaging/	packaging-26.4.dist-info/licenses/LICENSE | packaging-26.4.dist-info/licenses/LICENSE.APACHE | packaging-26.4.dist-info/licenses/LICENSE.BSD
+piexif	1.1.3	installed	MIT	https://pypi.org/project/piexif/	piexif-1.1.3.dist-info/LICENSE.txt
+pillow	13.0.0	installed	MIT-CMU	https://pypi.org/project/pillow/	pillow-13.0.0.dist-info/licenses/LICENSE
+pillow-jxl-plugin	1.3.8	installed	GPL-3.0-or-later	https://pypi.org/project/pillow-jxl-plugin/	pillow_jxl_plugin-1.3.8.dist-info/licenses/LICENSE
+pip	26.3	installed	MIT	https://pypi.org/project/pip/	pip-26.3.dist-info/licenses/
+platformdirs	4.4.0	vendored	MIT	https://pypi.org/project/platformdirs/	setuptools/_vendor/platformdirs-4.4.0.dist-info/licenses/LICENSE
+psutil	7.2.2	installed	BSD-3-Clause	https://pypi.org/project/psutil/	psutil-7.2.2.dist-info/LICENSE
+py7zr	1.1.4	installed	LGPL-2.1-or-later	https://pypi.org/project/py7zr/	py7zr-1.1.4.dist-info/licenses/LICENSE
+pybcj	1.0.8	installed	LGPL-2.1-or-later	https://pypi.org/project/pybcj/	pybcj-1.0.8.dist-info/licenses/LICENSE
+pyclipper	1.4.0	installed	MIT	https://pypi.org/project/pyclipper/	pyclipper-1.4.0.dist-info/licenses/LICENSE
+pycparser	3.12	installed	BSD-3-Clause	https://pypi.org/project/pycparser/	pycparser-3.12.dist-info/licenses/LICENSE
+pycryptodomex	3.24.2	installed	BSD, Public Domain	https://pypi.org/project/pycryptodomex/	pycryptodomex-3.24.2.dist-info/LICENSE.rst
+pydantic	2.14.4	installed	MIT	https://pypi.org/project/pydantic/	pydantic-2.14.4.dist-info/licenses/LICENSE
+pydantic_core	2.50.5	installed	MIT	https://pypi.org/project/pydantic_core/	pydantic_core-2.50.5.dist-info/licenses/LICENSE
+pyDeprecate	0.7.0	installed	Apache-2.0	https://pypi.org/project/pyDeprecate/	pydeprecate-0.7.0.dist-info/licenses/LICENSE
+Pygments	2.21.0	installed	BSD-2-Clause	https://pypi.org/project/Pygments/	pygments-2.21.0.dist-info/licenses/AUTHORS | pygments-2.21.0.dist-info/licenses/LICENSE
+pyparsing	3.3.3	installed	MIT	https://pypi.org/project/pyparsing/	pyparsing-3.3.3.dist-info/licenses/LICENSE
+pypdfium2	5.15.2	installed	BSD-3-Clause, Apache-2.0, dependency licenses	https://pypi.org/project/pypdfium2/	pypdfium2-5.15.2.dist-info/licenses/
+pyppmd	1.3.1	installed	LGPL-2.1-or-later	https://pypi.org/project/pyppmd/	pyppmd-1.3.1.dist-info/licenses/LICENSE
+PyQt6	6.12.1	installed	GPL-3.0-only	https://pypi.org/project/PyQt6/	pyqt6-6.12.1.dist-info/licenses/LICENSE
+PyQt6-Qt6	6.12.1	installed	LGPL v3	https://pypi.org/project/PyQt6-Qt6/	pyqt6_qt6-6.12.1.dist-info/LICENSE
+PyQt6_sip	13.13.1	installed	BSD-2-Clause	https://pypi.org/project/PyQt6_sip/	pyqt6_sip-13.13.1.dist-info/licenses/LICENSE
+python-dateutil	4.0.0	installed	BSD-3-Clause	https://pypi.org/project/python-dateutil/	python_dateutil-4.0.0.dist-info/licenses/AUTHORS.md | python_dateutil-4.0.0.dist-info/licenses/LICENSE
+python-docx	1.2.0	installed	MIT	https://pypi.org/project/python-docx/	python_docx-1.2.0.dist-info/licenses/LICENSE
+pywin32	312	installed	PSF	https://pypi.org/project/pywin32/	pywin32-312.dist-info/licenses/adodbapi/license.txt | pywin32-312.dist-info/licenses/com/License.txt | pywin32-312.dist-info/licenses/com/win32comext/mapi/src/MAPIStubLibrary/LICENSE | pywin32-312.dist-info/licenses/isapi/README.txt | pywin32-312.dist-info/licenses/pythonwin/License.txt | pywin32-312.dist-info/licenses/pythonwin/Scintilla/License.txt | pywin32-312.dist-info/licenses/pythonwin/pywin/idle/LICENSE.txt | pywin32-312.dist-info/licenses/win32/License.txt
+pywin32-ctypes	0.2.3	installed	BSD-3-Clause	https://pypi.org/project/pywin32-ctypes/	pywin32_ctypes-0.2.3.dist-info/LICENSE.txt
+PyYAML	6.0.4	installed	MIT	https://pypi.org/project/PyYAML/	pyyaml-6.0.4.dist-info/licenses/LICENSE
+QtPy	2.4.3	installed	MIT	https://pypi.org/project/QtPy/	QtPy-2.4.3.dist-info/LICENSE.txt
+regex	2026.11.30	installed	Apache-2.0 AND CNRI-Python	https://pypi.org/project/regex/	regex-2026.11.30.dist-info/licenses/LICENSE.txt
+requests	2.34.2	installed	Apache-2.0	https://pypi.org/project/requests/	requests-2.34.2.dist-info/licenses/LICENSE | requests-2.34.2.dist-info/licenses/NOTICE
+rfdetr	1.7.0	installed	Apache License 2.0	https://pypi.org/project/rfdetr/	rfdetr-1.7.0.dist-info/licenses/LICENSE
+rich	15.0.0	installed	MIT	https://pypi.org/project/rich/	rich-15.0.0.dist-info/licenses/LICENSE
+safetensors	0.8.0	installed	Apache Software License	https://pypi.org/project/safetensors/	safetensors-0.8.0.dist-info/licenses/LICENSE
+scipy	1.18.1	installed	BSD License	https://pypi.org/project/scipy/	scipy-1.18.1.dist-info/LICENSE.txt
+setuptools	84.2.1	installed	MIT	https://pypi.org/project/setuptools/	setuptools-84.2.1.dist-info/licenses/LICENSE
+shapely	2.2.0	installed	BSD-3-Clause	https://pypi.org/project/shapely/	shapely-2.2.0.dist-info/licenses/LICENSE.txt | shapely-2.2.0.dist-info/licenses/LICENSE_GEOS | shapely-2.2.0.dist-info/licenses/LICENSE_win32
+shellingham	1.5.4	installed	ISC License	https://pypi.org/project/shellingham/	shellingham-1.5.4.dist-info/LICENSE
+sniffio	1.3.1	installed	MIT OR Apache-2.0	https://pypi.org/project/sniffio/	sniffio-1.3.1.dist-info/LICENSE | sniffio-1.3.1.dist-info/LICENSE.APACHE2 | sniffio-1.3.1.dist-info/LICENSE.MIT
+socksio	1.0.0	installed	UNKNOWN	https://pypi.org/project/socksio/	socksio-1.0.0.dist-info/LICENSE
+spacy_pkuseg	1.0.2	installed	MIT	https://pypi.org/project/spacy_pkuseg/	spacy_pkuseg-1.0.2.dist-info/licenses/LICENSE
+srsly	2.5.6	installed	MIT	https://pypi.org/project/srsly/	srsly-2.5.6.dist-info/licenses/LICENSE
+supervision	0.28.0	installed	MIT	https://pypi.org/project/supervision/	supervision-0.28.0.dist-info/licenses/LICENSE.md
+sympy	1.14.0	installed	BSD	https://pypi.org/project/sympy/	sympy-1.14.0.dist-info/licenses/AUTHORS | sympy-1.14.0.dist-info/licenses/LICENSE
+texttable	1.7.4	installed	MIT	https://pypi.org/project/texttable/	texttable-1.7.4.dist-info/licenses/LICENSE
+tiktoken	0.14.0	installed	See package notices / verify	https://pypi.org/project/tiktoken/	tiktoken-0.14.0.dist-info/licenses/LICENSE
+tokenizers	0.23.3	installed	Apache Software License	https://pypi.org/project/tokenizers/	[portable root] licenses/runtime/Apache-2.0.txt
+tomli	2.4.0	vendored	MIT	https://pypi.org/project/tomli/	setuptools/_vendor/tomli-2.4.0.dist-info/licenses/LICENSE
+tomlkit	0.15.3	installed	MIT	https://pypi.org/project/tomlkit/	tomlkit-0.15.3.dist-info/licenses/LICENSE
+torch	2.10.0+cu128	installed	BSD-3-Clause	https://pypi.org/project/torch/	torch-2.10.0+cu128.dist-info/LICENSE | torch-2.10.0+cu128.dist-info/NOTICE
+torchvision	0.25.0+cu128	installed	BSD	https://pypi.org/project/torchvision/	torchvision-0.25.0+cu128.dist-info/LICENSE
+tqdm	4.70.1	installed	MPL-2.0 AND MIT	https://pypi.org/project/tqdm/	tqdm-4.70.1.dist-info/licenses/LICENCE
+transformers	5.25.0	installed	Apache 2.0 License	https://pypi.org/project/transformers/	transformers-5.25.0.dist-info/licenses/LICENSE
+truststore	0.10.5	installed	MIT	https://pypi.org/project/truststore/	truststore-0.10.5.dist-info/licenses/LICENSE
+typer	0.29.3	installed	MIT	https://pypi.org/project/typer/	typer-0.29.3.dist-info/licenses/LICENSE
+typing-inspection	0.4.5	installed	MIT	https://pypi.org/project/typing-inspection/	typing_inspection-0.4.5.dist-info/licenses/LICENSE
+typing_extensions	4.16.0	installed	PSF-2.0	https://pypi.org/project/typing_extensions/	typing_extensions-4.16.0.dist-info/licenses/LICENSE
+tzdata	2026.6	installed	Apache-2.0	https://pypi.org/project/tzdata/	tzdata-2026.6.dist-info/licenses/LICENSE | tzdata-2026.6.dist-info/licenses/licenses/LICENSE_APACHE
+unidic-lite	1.0.8	installed	MIT License	https://pypi.org/project/unidic-lite/	unidic_lite-1.0.8.dist-info/licenses/LICENSE | unidic_lite-1.0.8.dist-info/licenses/LICENSE.unidic
+urllib3	2.8.0	installed	MIT	https://pypi.org/project/urllib3/	urllib3-2.8.0.dist-info/licenses/LICENSE.txt
+websockets	17.4	installed	BSD-3-Clause	https://pypi.org/project/websockets/	websockets-17.4.dist-info/licenses/LICENSE
+wheel	0.46.3	vendored	MIT	https://pypi.org/project/wheel/	setuptools/_vendor/wheel-0.46.3.dist-info/licenses/LICENSE.txt
+zipp	3.23.0	vendored	MIT	https://pypi.org/project/zipp/	setuptools/_vendor/zipp-3.23.0.dist-info/licenses/LICENSE

@@ -1,0 +1,8 @@
+* -text
+*.svg diff
+*.py diff=python
+*.md diff
+*.otf binary
+*.ttf binary
+*.png binary
+*.qm binary
